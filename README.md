@@ -1,17 +1,13 @@
 # Student Records
 
-Android CRUD app (Kotlin, Jetpack Compose, Room).
+A simple Android CRUD app for managing student records (name, course and year level). Built with Kotlin, Jetpack Compose and Room (local SQLite database) as a team laboratory activity on Git and GitHub collaboration.
 
 ## Team
-| Member | Role | Branch |
-|---|---|---|
-| Member 1 | Team Leader / Repo Maintainer | feature/setup-docs |
-| Member 2 | Create | feature/create |
-| Member 3 | Read | feature/read |
-| Member 4 | Update | feature/update |
-| Member 5 | Delete + theme | feature/delete |
 
-## Run
-1. `git clone <repo url>`
-2. Open the folder in Android Studio and let Gradle sync.
-3. Run on an emulator or phone.
+| Member | Name | Role | Feature | Branch |
+|---|---|---|---|---|
+| 1 | Aron O. Angeles | Team Leader / Repo Maintainer | Project setup, database, docs | `feature/setup-docs` |
+| 2 | Benjamin G. Alvarado III | Developer | Create: add student screen | `feature/create` |
+| 3 | Claude F. Alvarez | Developer | Read: student list and search | `feature/read` |
+| 4 | Mark Christian S. Amador | Developer | Update: edit student screen | `feature/update` |
+| 5 | Regie F. Apues | Developer / UI | Delete and app theme | `feature/delete` |
