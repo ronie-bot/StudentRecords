@@ -14,17 +14,24 @@ abstract class AppDatabase : RoomDatabase() {
         @Volatile private var INSTANCE: AppDatabase? = null
 
         // Runs only when the database file is first created.
+        private val sampleStudents = listOf(
+            Student(name = "Ana Reyes", course = "BSIT", yearLevel = 1),
+            Student(name = "Ben Santos", course = "BSCS", yearLevel = 2),
+            Student(name = "Carla Lim", course = "BSIT", yearLevel = 3),
+            Student(name = "Dino Cruz", course = "BSIS", yearLevel = 4),
+            Student(name = "Ella Tan", course = "BSCS", yearLevel = 5)
+        )
+
+        // Runs only when the database file is first created.
         private val seedCallback = object : RoomDatabase.Callback() {
             override fun onCreate(db: SupportSQLiteDatabase) {
                 super.onCreate(db)
-                db.execSQL(
-                    "INSERT INTO students (name, course, yearLevel) VALUES " +
-                    "('Ana Reyes', 'BSIT', 1), " +
-                    "('Ben Santos', 'BSCS', 2), " +
-                    "('Carla Lim', 'BSIT', 3), " +
-                    "('Dino Cruz', 'BSIS', 4), " +
-                    "('Ella Tan', 'BSCS', 5)"
-                )
+                sampleStudents.forEach {
+                    db.execSQL(
+                        "INSERT INTO students (name, course, yearLevel) VALUES (?, ?, ?)",
+                        arrayOf<Any>(it.name, it.course, it.yearLevel)
+                    )
+                }
             }
         }
 
