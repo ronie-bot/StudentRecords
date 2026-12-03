@@ -107,15 +107,30 @@ fun StudentListScreen(
 
             if (students.isEmpty()) {
 
-                Text(
-                    text = if (searchText.isBlank()) {
-                        "No records yet"
-                    } else {
-                        "No students found"
-                    },
-                    style = MaterialTheme.typography.bodyLarge,
-                    modifier = Modifier.padding(16.dp)
-                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(32.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    Text(
+                        text = if (searchText.isBlank()) {
+                            "No records yet"
+                        } else {
+                            "No students found"
+                        },
+                        style = MaterialTheme.typography.titleMedium
+                    )
+
+                    Text(
+                        text = if (searchText.isBlank()) {
+                            "Add a student to get started."
+                        } else {
+                            "Try searching for another name or course."
+                        },
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                }
 
             } else {
 
