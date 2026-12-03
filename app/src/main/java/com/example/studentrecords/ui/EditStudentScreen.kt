@@ -100,6 +100,7 @@ fun EditStudentScreen(viewModel: StudentViewModel, studentId: Int, onDone: () ->
                     modifier = Modifier.fillMaxWidth()
                 ) { Text("Save") }
 
+                // Opens the delete confirmation dialog
                 Button(
                     onClick = { showDeleteDialog = true },
                     colors = ButtonDefaults.buttonColors(
@@ -108,6 +109,7 @@ fun EditStudentScreen(viewModel: StudentViewModel, studentId: Int, onDone: () ->
                     modifier = Modifier.fillMaxWidth()
                 ) { Text("Delete") }
 
+                // Return to the list without saving
                 OutlinedButton(
                     onClick = onDone,
                     modifier = Modifier.fillMaxWidth()
