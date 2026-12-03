@@ -77,6 +77,7 @@ fun EditStudentScreen(viewModel: StudentViewModel, studentId: Int, onDone: () ->
                     Text(it, color = MaterialTheme.colorScheme.error)
                 }
 
+                // Validate the fields before saving
                 Button(
                     onClick = {
                         val message = validateStudent(name, course, yearText)
