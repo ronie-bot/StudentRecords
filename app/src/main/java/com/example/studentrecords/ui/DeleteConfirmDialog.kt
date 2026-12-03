@@ -8,6 +8,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.studentrecords.ui.theme.StudentRecordsTheme
 
+/**
+ * Confirmation dialog shown before deleting a student record.
+ * onConfirm deletes the record, onDismiss cancels and closes the dialog.
+ */
 @Composable
 fun DeleteConfirmDialog(
     studentName: String,
