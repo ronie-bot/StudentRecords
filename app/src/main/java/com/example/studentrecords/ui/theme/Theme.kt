@@ -6,9 +6,28 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 
-// Member 5: customise light and dark schemes
-private val DarkColors = darkColorScheme(primary = Purple80, secondary = PurpleGrey80)
-private val LightColors = lightColorScheme(primary = Purple40, secondary = PurpleGrey40)
+// Member 5: light and dark schemes
+private val DarkColors = darkColorScheme(
+    primary = DarkPrimary,
+    onPrimary = DarkOnPrimary,
+    secondary = DarkSecondary,
+    error = DarkError,
+    background = DarkBackground,
+    onBackground = DarkOnBackground,
+    surface = DarkBackground,
+    onSurface = DarkOnBackground
+)
+
+private val LightColors = lightColorScheme(
+    primary = LightPrimary,
+    onPrimary = LightOnPrimary,
+    secondary = LightSecondary,
+    error = LightError,
+    background = LightBackground,
+    onBackground = LightOnBackground,
+    surface = LightBackground,
+    onSurface = LightOnBackground
+)
 
 @Composable
 fun StudentRecordsTheme(
