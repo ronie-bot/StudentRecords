@@ -75,6 +75,7 @@ fun StudentListScreen(
                 .padding(16.dp)
         ) {
 
+
             OutlinedTextField(
                 value = searchText,
                 onValueChange = {
@@ -86,9 +87,21 @@ fun StudentListScreen(
                 placeholder = {
                     Text("Enter name or course")
                 },
+                trailingIcon = {
+                    if (searchText.isNotEmpty()) {
+                        TextButton(
+                            onClick = {
+                                viewModel.searchText.value = ""
+                            }
+                        ) {
+                            Text("Clear")
+                        }
+                    }
+                },
                 modifier = Modifier.fillMaxWidth(),
                 singleLine = true
             )
+
 
             Spacer(modifier = Modifier.height(16.dp))
 
